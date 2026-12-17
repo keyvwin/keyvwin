@@ -34,3 +34,7 @@ claude plugin marketplace add keyvwin/b2bsearch-plugin
 ```
 
 You need an [Apify account](https://apify.com) and a token from Console → Settings → Integrations. Pricing is per result, and the Pricing tab of each Actor has the numbers.
+
+## Guides
+
+Step-by-step guides with prompts and inputs to copy: [B2B lead generation guide](https://blog.sputnik.io/b2b-lead-generation-guide). It links every guide by task: lead lists, work emails, CRM enrichment for HubSpot, Salesforce and Attio, n8n workflows, and Claude Code sessions
